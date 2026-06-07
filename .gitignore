@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+renv/staging/
+*.html
+*.pdf
+*.log
+data/raw/
+data/intermediate/
+results/
+figures/generated/
