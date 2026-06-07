@@ -5,6 +5,23 @@ This repository is a curated R-only map for spatial transcriptomics analysis. It
 
 本仓库是一个只收录 R / Bioconductor / R Shiny 方法的空间转录组方法目录。编排方式按常见分析流程展开，而不是简单按字母排序：数据对象、质控、标准化、空间统计、细胞类型推断、空间域、邻域、通讯、整合和可视化汇报。
 
+## Table of Contents / 目录
+
+- [Scope / 收录范围](#scope)
+- [Recommended Workflow / 推荐分析路线](#recommended-workflow)
+- [Practical Routes / 实用组合](#practical-routes)
+- [R Method Catalog / R 方法目录](methods.md)
+  - [Data containers and general toolkits](methods.md#data-containers)
+  - [QC and normalization](methods.md#qc-normalization)
+  - [Spatially variable genes and patterns](methods.md#spatial-signal)
+  - [Cell-type annotation and deconvolution](methods.md#cell-types)
+  - [Tissue domains and niches](methods.md#domains-niches)
+  - [Neighborhoods and communication](methods.md#neighborhoods-communication)
+  - [Integration and alignment](methods.md#integration-alignment)
+- [Papers / 论文](papers.md)
+
+<a id="scope"></a>
+
 ## Scope / 收录范围
 
 - Include: methods with a usable R package, Bioconductor package, or R-first workflow.
@@ -14,6 +31,8 @@ This repository is a curated R-only map for spatial transcriptomics analysis. It
 - 收录：有可用 R 包、Bioconductor 包或以 R 为主的流程。
 - 不收录：纯 Python、Julia、JavaScript、纯 GUI 工具，除非它们明确嵌入 R 流程。
 - 优先：有论文、文档、示例数据或可复现教程的方法。
+
+<a id="recommended-workflow"></a>
 
 ## Recommended Workflow / 推荐分析路线
 
@@ -30,6 +49,8 @@ This repository is a curated R-only map for spatial transcriptomics analysis. It
 | 9. Cell-cell communication | Add spatial constraints to ligand-receptor hypotheses. | 在配体-受体推断中加入空间约束。 | `CellChat`, `SpaTalk`, `NicheNet`, `mistyR` |
 | 10. Integration | Align slices, batches, platforms, or samples. | 整合切片、批次、平台或多样本。 | `PRECAST`, `SPIRAL`, `BASS`, `SpatialMNN`, `SpaMTP` |
 | 11. Reporting | Produce interpretable figures and reproducible reports. | 输出可解释图片和可复现报告。 | `Voyager`, `semla`, `SPATA2`, `ggplot2`, `patchwork` |
+
+<a id="practical-routes"></a>
 
 ## Practical Routes / 实用组合
 
@@ -75,4 +96,3 @@ This repository is inspired by public spatial omics lists, especially:
 - [p-gueguen/Spatial_transcriptomics_tools](https://github.com/p-gueguen/Spatial_transcriptomics_tools)
 
 The entries here are reorganized by R-only usability and by a practical analysis path.
-
